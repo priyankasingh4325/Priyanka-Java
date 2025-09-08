@@ -1,0 +1,28 @@
+public class utilsTest {
+
+  @Test
+    public void testValidEnglishWord() {
+        boolean result = utils.validateEnglishWord("Nice");
+        Assert.assertTrue(result, "Expected 'Nice' is valid English word");
+    }
+
+ @Test
+    public void testInvalidEnglishWord() {
+        boolean result = utils.validEnglishWord("PQ");
+        Assert.assertFalse(result, "Expected 'PQ' is invalid word");
+    }
+
+
+ @Test
+    public void testPalindromeWord() {
+        boolean result = utils.validatePalindrome("madam");
+        Assert.assertTrue(result, "Expected 'madam' is palindrome");
+    }
+
+ @Test
+    public void testValidAnagram() {
+        boolean result = utils.validteAnagrams("listen", "silent");
+        Assert.assertTrue(result, "Expected 'listen' and 'silent' is anagrams");
+    }
+
+}
